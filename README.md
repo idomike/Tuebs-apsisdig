@@ -18,11 +18,11 @@ Implementasi akselerator inferensi **Tiny-CNN INT8 Constant-Weight** pada teknol
 ## Cara Menjalankan Ulang
 1. **Simulasi RTL (`Icarus Verilog`):**
    ```bash
-   iverilog -I 01_rtl_code -o sim.vvp 01_rtl_code/tiny_cnn_top.v 02_simulasi/tb_tiny_cnn.v
+   iverilog -I src -o sim.vvp src/tiny_cnn_top.v tb/tb_tiny_cnn.v
    vvp sim.vvp
    ```
 2. **Sintesis & Implementasi Fisik (`LibreLane`):**
    ```bash
-   cd 01_rtl_code
+   cd librelane
    librelane config.json
    ```
