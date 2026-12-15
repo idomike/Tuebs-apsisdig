@@ -20,7 +20,7 @@ module tb_tiny_cnn;
         .done(done)
     );
 
-    // Clock 50 MHz (Periode 20 ns)
+    // Clock 22.22 MHz (Periode 45.0 ns)
     always #22.5 clk = ~clk;
 
     // Memori pembaca file test_vectors.hex (20 baris x 66 byte)

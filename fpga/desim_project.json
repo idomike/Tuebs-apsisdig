@@ -1,0 +1,1 @@
+{"project_name":"Tiny_CNN_ZeroSkipping_DESim","top_module":"fpga_top_wrapper","clock_period_ns":45.0,"rtl_sources":["../src/tiny_cnn_top.v","../src/weights_const.vh","fpga_top_wrapper.v"]}
