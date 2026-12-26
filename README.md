@@ -3,7 +3,7 @@
 Implementasi akselerator inferensi **Tiny-CNN INT8 Constant-Weight** pada teknologi proses **SkyWater 130nm (`sky130A`)** menggunakan alur open-source RTL-to-GDSII **LibreLane**. Desain menerapkan **Input Zero-Skipping** pada lapisan Conv2D dan **Activation Zero-Skipping** pada lapisan Fully Connected (FC) dengan arsitektur *3-stage pipelined* pada `CLOCK_PERIOD = 45.0 ns` (~22,2 MHz).
 
 ## Informasi Proyek
-- **Perancang:** Ridho Ramadani Saputra, Muhammad Adib Althoriq
+- **Perancang:** Ridho Ramadani Saputra, Muhammad Adib Althoriq, Yahya Musyaffa Ahsan
 - **Run Sign-Off:** `RUN_2026-12-14_20-52-36`
 - **Akurasi Fungsional:** 20 / 20 sampel uji cocok 100% dengan model referensi Python INT8.
 - **Status Manufaktur:** Antenna Passed, LVS Passed (0 error), DRC Passed (0 error).
