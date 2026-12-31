@@ -1,7 +1,7 @@
 {
     "DESIGN_NAME": "tiny_cnn_top",
     "VERILOG_FILES": [
-        "dir::tiny_cnn_top.v"
+        "dir::tiny_cnn_top.nl.v"
     ],
     "VERILOG_INCLUDE_DIRS": [
         "dir::."
